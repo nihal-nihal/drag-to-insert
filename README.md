@@ -2,9 +2,9 @@
 
 [Try it on your phone](https://nihal-nihal.github.io/drag-to-insert/)
 
-A pass foreshortens against a reader and slips through its opening. Tap to toggle.
+A tilted card slips through a glowing slot. Tap to toggle.
 
-**Gesture** — Slide the pass down. Pull it up to retrieve it. Use the circular arrow to reset.
+**Gesture** — Slide down to insert and up to retrieve. Use the circular arrow to reset.
 
 A standalone HTML Canvas study by Nihal Ghotale. Inspired by [Philip Davis’s SwiftUI experiment](https://x.com/philipcdavis/status/1509569067639730178). Independent browser implementation, with no embedded reference footage or third-party runtime.
 
